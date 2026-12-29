@@ -2,7 +2,7 @@
 
 Họ tên: Pham Quang Vinh
 Lớp: CNTT1
-Trình duyệt và phiên bản (chrome://version hoặc edge://version): Coc Coc
+Trình duyệt và phiên bản (chrome://version hoặc edge://version): chrome://version
 
 | Việc đo (chế độ thiết bị, 390 px) | Kết quả bạn thấy |
 |---|---|
